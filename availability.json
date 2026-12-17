@@ -18,7 +18,7 @@
     },
     {
      "t": "20:00",
-     "open": false
+     "open": true
     }
    ],
    "closed": false
@@ -36,7 +36,7 @@
     },
     {
      "t": "19:15",
-     "open": true
+     "open": false
     },
     {
      "t": "20:00",
@@ -242,5 +242,5 @@
    "closed": false
   }
  ],
- "updated": "2026-12-17T19:34"
+ "updated": "2026-12-17T20:12"
 }
