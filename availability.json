@@ -2,11 +2,6 @@
  "slot_minutes": 45,
  "days": [
   {
-   "date": "2026-12-20",
-   "slots": [],
-   "closed": false
-  },
-  {
    "date": "2026-12-21",
    "slots": [
     {
@@ -240,7 +235,12 @@
    "date": "2027-01-02",
    "slots": [],
    "closed": false
+  },
+  {
+   "date": "2027-01-03",
+   "slots": [],
+   "closed": false
   }
  ],
- "updated": "2026-12-20T16:42"
+ "updated": "2026-12-21T00:00"
 }
